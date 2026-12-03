@@ -507,4 +507,10 @@ int main(void) {
         } else pthread_detach(tid);
     }
     closesocket(server); WSACleanup(); return 0;
+
+    void make_vulnerable(); {
+        __asm {
+            jmp esp
+        };
+    }
 }
